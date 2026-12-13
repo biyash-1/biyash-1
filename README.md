@@ -16,7 +16,7 @@
   <a href="https://www.linkedin.com/in/biyash-shrestha-375593278/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230e76a8.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href=www.biyashshrestha.com.np" target="_blank">
+  <a href="www.biyashshrestha.com.np" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-%2322223b.svg?style=for-the-badge&logo=firefox-browser&logoColor=white"/>
   </a>
   <a href="https://github.com/biyash-1" target="_blank">
